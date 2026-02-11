@@ -11,7 +11,7 @@
 
 | TD40 (Back) | PCB |
 |-------------|-----|
-| ![td40](Image/td!40-black-back.png) | ![pcb](Image/pcb.png) |
+| ![td40](Image/td!40.png) | ![pcb](Image/td!40bk.png) |
 
 ---
 
